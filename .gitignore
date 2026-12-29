@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+coverage/
+.env*
+.codelensgraph/
+*.db
+*.db-wal
+*.db-shm
+*.scip
+*.log
+.DS_Store
+Thumbs.db

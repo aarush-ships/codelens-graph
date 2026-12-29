@@ -1,0 +1,13 @@
+{
+  "name": "codelens-graph",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Local-first code graph engine, MCP server, and interactive call-graph diagram studio.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}

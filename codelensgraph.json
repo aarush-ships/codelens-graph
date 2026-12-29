@@ -1,0 +1,22 @@
+{
+  "repoId": "codelens-graph",
+  "exclude": [
+    "node_modules/**",
+    "dist/**",
+    "build/**",
+    "coverage/**",
+    ".codelensgraph/**",
+    "**/*.min.js"
+  ],
+  "storeSource": true,
+  "languages": [
+    "typescript",
+    "javascript",
+    "python",
+    "go",
+    "rust",
+    "java",
+    "csharp",
+    "ruby"
+  ]
+}
